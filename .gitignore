@@ -1,0 +1,24 @@
+# Výstupy kompilace STM32CubeIDE / CMake
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Lokální nastavení Eclipse / CubeIDE / CubeMX
+.metadata/
+.settings/
+.mxproject
+*.launch
+
+# Dočasné soubory OS
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
